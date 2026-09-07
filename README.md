@@ -4,6 +4,8 @@ A weather monitoring and visualization system built around an ESP32.
 
 The project measures environmental data using a DHT22 sensor, displays live measurements and graphs on an ILI9341 TFT display, and sends measurements to a Python program over serial for logging and historical visualization.
 
+<img width="4000" height="3000" alt="PXL_20260907_161230441 MP" src="https://github.com/user-attachments/assets/70c80969-6ee0-4c17-8764-2721c6377118" />
+
 ## Features
 
 * Temperature and humidity measurement
