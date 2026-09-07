@@ -16,12 +16,6 @@ def write_read(x):
     data = esp32.readline()
     return data
 
-def not_main():
-    while True:
-        num = input("Enter a number: ")
-        value   = write_read(num)
-        print(value)
-
 def read_data():
     raw_data = esp32.readline()
     if not raw_data:
